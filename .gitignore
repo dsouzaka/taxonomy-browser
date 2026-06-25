@@ -1,0 +1,6 @@
+venv/
+taxonomy.db
+__pycache__/
+*.pyc
+.DS_Store
+data/
